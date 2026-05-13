@@ -1,0 +1,58 @@
+import '../models/product.dart';
+
+final List<Product> products = [
+  Product(
+    name: 'Burun Konisi',
+    category: 'Gövde Bileşenleri',
+    price: 1250.0,
+    description: 'Roketin en ön kısmında bulunan, aerodinamik direnci azaltmak için tasarlanmış parça.',
+    usageArea: 'Roketin uç kısmı',
+    advantage: 'Yüksek hızlarda stabilite sağlar ve hava sürtünmesini minimize eder.',
+    image: 'assets/images/burun_konisi.png',
+  ),
+  Product(
+    name: 'Fiberglas Gövde',
+    category: 'Gövde Bileşenleri',
+    price: 3500.0,
+    description: 'Dayanıklı ve hafif fiberglas malzemeden üretilmiş ana gövde borusu.',
+    usageArea: 'Roketin ana iskeleti',
+    advantage: 'Hafifliği sayesinde daha yüksek irtifalara ulaşım imkanı sunar.',
+    image: 'assets/images/fiberglas_govde.png',
+  ),
+  Product(
+    name: 'Alüminyum Kanatçık',
+    category: 'Stabilizasyon',
+    price: 850.0,
+    description: 'Roketin uçuş sırasında dik durmasını sağlayan hassas kesim kanatçıklar.',
+    usageArea: 'Roketin alt gövdesi',
+    advantage: 'Dayanıklı yapısı ile yüksek basınç altında formunu korur.',
+    image: 'assets/images/aluminyum_kanatcik.png',
+  ),
+  Product(
+    name: 'Roket Motoru',
+    category: 'İtki Sistemi',
+    price: 5000.0,
+    description: 'Katı yakıtlı, yüksek itki gücüne sahip hobi roket motoru.',
+    usageArea: 'Motor yatağı',
+    advantage: 'Güvenilir ateşleme ve stabil yanma süresi.',
+    image: 'assets/images/roket_motoru.png',
+  ),
+  Product(
+    name: 'Kurtarma Paraşütü',
+    category: 'Kurtarma Sistemi',
+    price: 1100.0,
+    description: 'Yırtılmaz naylon kumaştan üretilmiş, güvenli iniş sağlayan paraşüt.',
+    usageArea: 'Gövde içi ayırma bölgesi',
+    advantage: 'Hafif ve kolay katlanabilir yapısı ile her zaman açılır.',
+    image: 'assets/images/kurtarma_parasutu.png',
+  ),
+  Product(
+    name: 'Aviyonik Kart',
+    category: 'Elektronik',
+    price: 2750.0,
+    description: 'Uçuş verilerini kaydeden ve kurtarma sistemini tetikleyen ana işlemci kartı.',
+    usageArea: 'Aviyonik bölmesi',
+    advantage: 'Hassas sensörleri ile doğru veri ölçümü ve zamanında tetikleme yapar.',
+    image: 'assets/images/aviyonik_kart.png',
+  ),
+];
